@@ -1,0 +1,106 @@
+.productCard {
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    border-radius: 1rem;
+    width: 200px;
+    transition: transform 0.5s;
+    padding: 0.3rem 0.3rem 1rem 0.3rem;
+    cursor: pointer;
+    gap: 1rem;
+}
+.productCard p {
+    margin: 0;
+}
+.productImg {
+   object-fit: cover;
+   width: 100%;
+   background-color: rgba(0, 0, 0, 0.03);
+   border-radius: 1rem;
+}
+.infoWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding: 0 0.5rem;
+}
+.productTitle, .productPrice {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+.btnWrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.8rem;
+}
+.numInput {
+    width: 1.5rem;
+    height: 1.5rem;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+
+.productCard:hover {
+    transform: translateY(-10px);
+}
+
+.countBtn {
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 50%;
+    width: 2.2rem;
+    height: 2.2rem;
+    text-align: center;
+    border: none;
+    background-color: black;
+    cursor: pointer;
+}
+
+.addBtn {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 0.6rem 1.3rem;
+    font-weight: 600;
+    border-radius: 1.5rem;
+    align-self: center;
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+.addBtn:hover {
+    border: 1px solid black;
+    background-color: white;
+    color: black;
+}
+
+.controlsWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+.separator {
+    width: 90%;
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 0;
+    align-self: center;
+}
+
+
+
+/* Target Chrome, Safari, Edge, and Opera */
+.numInput::-webkit-outer-spin-button,
+.numInput::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Target Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}

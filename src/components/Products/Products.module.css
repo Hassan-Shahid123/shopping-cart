@@ -1,0 +1,31 @@
+.productSection {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.productList {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    row-gap: 2rem;
+    column-gap: 2rem;
+}
+
+.spacedText {
+    padding: 10vh 0;
+}
+
+@media(max-width: 768px) {
+    .productList {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
+
+@media(max-width: 500px) {
+    .productList {
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        align-items: center;
+    }
+}
