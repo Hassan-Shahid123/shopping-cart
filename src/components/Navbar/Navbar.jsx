@@ -24,13 +24,13 @@ export default function Navbar({ highlight }) {
         Home
       </Link>
       <Link
-        to="products"
+        to="/products"
         className={`${styles.link} ${highlight === "products" ? styles.active : ""}`}
       >
         Products
       </Link>
       <Link
-        to="cart"
+        to="/cart"
         className={`${styles.link} ${highlight === "cart" ? styles.active : ""}`}
       >
         Cart {(quantity > 0) && <span>({quantity})</span>}

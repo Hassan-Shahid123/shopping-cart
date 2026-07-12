@@ -3,22 +3,19 @@
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 1rem 3rem;
 }
 .productList {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    width: 100%;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     row-gap: 2rem;
     column-gap: 2rem;
+    
 }
 
 .spacedText {
     padding: 10vh 0;
-}
-
-@media(max-width: 768px) {
-    .productList {
-        grid-template-columns: 1fr 1fr 1fr;
-    }
 }
 
 @media(max-width: 500px) {

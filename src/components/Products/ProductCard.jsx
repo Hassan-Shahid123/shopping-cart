@@ -49,27 +49,28 @@ export default function ProductCard({ product }) {
         <p className={styles.productPrice}>${price}</p>
       </div>
 
-      <hr className={styles.separator}/>
+      <hr className={styles.separator} />
 
       <div className={styles.controlsWrapper}>
         <div className={`${styles.btnWrapper}`}>
-        <button className={styles.countBtn} onClick={decrement}>
-          &minus;
+          <button className={styles.countBtn} onClick={decrement}>
+            &minus;
+          </button>
+          <input
+            type="number"
+            className={styles.numInput}
+            value={quantity}
+            onChange={handleChange}
+            onFocus={(e) => e.target.select()}
+            min="1"
+          />
+          <button className={styles.countBtn} onClick={increment}>
+            +
+          </button>
+        </div>
+        <button className={styles.addBtn} onClick={addHandler}>
+          Add to Cart
         </button>
-        <input
-          type="number"
-          className={styles.numInput}
-          value={quantity}
-          onChange={handleChange}
-          min="0"
-        />
-        <button className={styles.countBtn} onClick={increment}>
-          +
-        </button>
-      </div>
-      <button className={styles.addBtn} onClick={addHandler}>
-        Add to Cart
-      </button>
       </div>
     </div>
   );

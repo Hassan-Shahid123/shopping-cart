@@ -62,6 +62,12 @@
     padding: 0.5rem;
     font-size: 1.2rem;
     border-radius: 0.5rem;
+    border: 1.5px solid rgb(221, 221, 221);
+    outline: none;
+}
+.emailInput:focus {
+    border-color: rgba(0, 0, 0, 0.2);
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.3); 
 }
 .subBtn {
     background-color: black;

@@ -3,7 +3,8 @@
     flex-direction: column;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
     border-radius: 1rem;
-    width: 200px;
+    width: 100%;
+    max-width: 350px;
     transition: transform 0.5s;
     padding: 0.3rem 0.3rem 1rem 0.3rem;
     cursor: pointer;
@@ -13,8 +14,9 @@
     margin: 0;
 }
 .productImg {
-   object-fit: cover;
+   object-fit: contain;
    width: 100%;
+   height: 220px;
    background-color: rgba(0, 0, 0, 0.03);
    border-radius: 1rem;
 }
@@ -32,14 +34,14 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 0.8rem;
+    gap: 1.1rem;
 }
 .numInput {
     width: 1.5rem;
     height: 1.5rem;
     text-align: center;
     font-size: 1.2rem;
-    font-weight: 600;
+    font-weight: 400;
 }
 
 
@@ -49,8 +51,8 @@
 
 .countBtn {
     color: white;
-    font-size: 1.1rem;
-    font-weight: 600;
+    font-size: 1.5rem;
+    font-weight: 400;
     border-radius: 50%;
     width: 2.2rem;
     height: 2.2rem;
@@ -59,20 +61,23 @@
     background-color: black;
     cursor: pointer;
 }
+.countBtn:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
 
 .addBtn {
     background-color: black;
     color: white;
     border: none;
     padding: 0.6rem 1.3rem;
-    font-weight: 600;
+    font-weight: 400;
     border-radius: 1.5rem;
     align-self: center;
     font-size: 1.1rem;
     cursor: pointer;
 }
 .addBtn:hover {
-    border: 1px solid black;
+    outline: 2px solid black;
     background-color: white;
     color: black;
 }
@@ -81,7 +86,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 0.5rem;
+    gap: 0.9rem;
 }
 .separator {
     width: 90%;
@@ -103,4 +108,8 @@
 /* Target Firefox */
 input[type=number] {
   -moz-appearance: textfield;
+}
+
+.numInput::selection {
+    background-color: #ddd;
 }
