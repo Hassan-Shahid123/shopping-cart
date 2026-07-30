@@ -22,7 +22,7 @@
 .btnWrapper {
     display: flex;
     align-items: center;
-    gap: 0.8rem;
+    gap: 0.4rem;
 }
 .countBtn {
     width: 2rem;
@@ -44,13 +44,52 @@
 .price {
     font-size: 1.2rem;
     font-weight: 600;
-    width: 8ch;
+    max-width: 8ch;
 }
 .title {
-    
     font-weight: 600;
     width: 10ch;
 }
 .quantity {
     font-weight: 500;
+    width: 3ch;
+    text-align: center;
+}
+.priceWrapper {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+.deleteBtn {
+  border: none;
+  background-color: rgba(255, 0, 0, 0.2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  padding: 0.4rem;
+  cursor: pointer;
+}
+.deleteBtn:hover {
+  background-color: rgba(255, 0, 0, 0.3);
+}
+
+@media (max-width: 800px) {
+  .deleteBtn {
+    display: none;
+  }
+}
+@media (max-width: 650px) {
+  .productItem {
+    gap: 0.8rem;
+  }
+  .priceWrapper {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+@media (max-width: 500px) {
+  .productItem {
+    flex-direction: column;
+  }
 }

@@ -17,7 +17,7 @@ function useData(url) {
           return res.json();
         })
         .then((res) => setData({ products: res.products, total: res.total }))
-        .catch((err) => setError(err))
+        .catch((err) => setError(err.message))
         .finally(() => setLoading(false));
     }
 
@@ -56,14 +56,12 @@ export default function Products() {
       <main>
         <section className={styles.productSection}>
           <h2>Smartphones</h2>
-          {phoneLoading && <h3 className={styles.spacedText}>Loading...</h3>}
+          {phoneLoading && <div className={`${styles.loadingSpinner}`}></div>}
           {phoneError && <h3 className={styles.spacedText}>{phoneError}</h3>}
           {phoneData && (
             <div className={styles.productList}>
               {phoneData.products.map((product) => {
-                return (
-                  <ProductCard key={product.id} product={product} />
-                );
+                return <ProductCard key={product.id} product={product} />;
               })}
             </div>
           )}
@@ -71,14 +69,12 @@ export default function Products() {
 
         <section className={styles.productSection}>
           <h2>Laptops</h2>
-          {laptopLoading && <h3 className={styles.spacedText}>Loading...</h3>}
+          {laptopLoading && <div className={`${styles.loadingSpinner}`}></div>}
           {laptopError && <h3 className={styles.spacedText}>{laptopError}</h3>}
           {laptopData && (
             <div className={styles.productList}>
               {laptopData.products.map((product) => {
-                return (
-                  <ProductCard key={product.id} product={product} />
-                );
+                return <ProductCard key={product.id} product={product} />;
               })}
             </div>
           )}
@@ -86,14 +82,12 @@ export default function Products() {
 
         <section className={styles.productSection}>
           <h2>Tablets</h2>
-          {tabletLoading && <h3 className={styles.spacedText}>Loading...</h3>}
+          {tabletLoading && <div className={`${styles.loadingSpinner}`}></div>}
           {tabletError && <h3 className={styles.spacedText}>{tabletError}</h3>}
           {tabletData && (
             <div className={styles.productList}>
               {tabletData.products.map((product) => {
-                return (
-                  <ProductCard key={product.id} product={product} />
-                );
+                return <ProductCard key={product.id} product={product} />;
               })}
             </div>
           )}

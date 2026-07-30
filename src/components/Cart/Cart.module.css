@@ -143,3 +143,21 @@
     border: none;
     border-radius: 0.8rem;
 }
+
+@media (max-width: 1200px) {
+  .cartContainer {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+@media (max-width: 375px) {
+  .cartSection {
+    padding: 1rem;
+  }
+  .totalSection {
+    padding: 1rem;
+  }
+  .promoInput {
+    width: 8rem;
+  }
+}

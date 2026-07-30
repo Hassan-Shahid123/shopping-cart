@@ -25,7 +25,9 @@ export default function Cart() {
         <main className={styles.emptyCart}>
           <div className={styles.emptyContainer}>
             <h2>Your cart is empty</h2>
-            <Link to="/products" className={styles.shopBtn}>Shop Now</Link>
+            <Link to="/products" className={styles.shopBtn}>
+              Shop Now
+            </Link>
           </div>
         </main>
       </>
@@ -45,7 +47,7 @@ export default function Cart() {
           </div>
           <div className={styles.productItems}>
             {cart.map((item) => {
-              return <ProductItem item={item} />;
+              return <ProductItem key={item.product.id} item={item} />;
             })}
           </div>
         </section>
@@ -53,11 +55,15 @@ export default function Cart() {
         <section className={styles.totalSection}>
           <span className={styles.totalHeader}>Promo code</span>
           <div className={styles.inputWrapper} tabIndex="0">
-            <input type="text" className={styles.promoInput} placeholder="Type here..." />
+            <input
+              type="text"
+              className={styles.promoInput}
+              placeholder="Type here..."
+            />
             <button className={styles.applyBtn}>Apply</button>
           </div>
 
-          <hr className={styles.separator}/>
+          <hr className={styles.separator} />
 
           <div className={styles.totalWrapper}>
             <div className={`${styles.totalRow} ${styles.lightText}`}>

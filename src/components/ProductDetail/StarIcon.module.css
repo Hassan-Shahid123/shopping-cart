@@ -1,0 +1,21 @@
+.filled {
+  fill: rgb(255, 187, 0);
+  stroke: rgb(255, 187, 0);
+  stroke-width: 20;
+}
+
+.empty {
+  fill: transparent;
+  stroke: rgb(255, 187, 0);
+  stroke-width: 60;
+}
+
+.hide {
+  display: none;
+}
+
+@media (max-width: 650px) {
+  .hide {
+    display: block;
+  }
+}
