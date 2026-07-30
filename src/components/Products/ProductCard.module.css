@@ -7,7 +7,6 @@
     max-width: 350px;
     transition: transform 0.5s;
     padding: 0.3rem 0.3rem 1rem 0.3rem;
-    cursor: pointer;
     gap: 1rem;
 }
 .productCard p {
@@ -19,6 +18,10 @@
    height: 220px;
    background-color: rgba(0, 0, 0, 0.03);
    border-radius: 1rem;
+   cursor: pointer;
+}
+.productImg:hover {
+  opacity: 0.85;
 }
 .infoWrapper {
     display: flex;
@@ -29,6 +32,10 @@
 .productTitle, .productPrice {
     font-weight: 600;
     font-size: 1.1rem;
+}
+.productTitle:hover {
+  text-decoration: underline;
+  cursor: pointer;
 }
 .btnWrapper {
     display: flex;

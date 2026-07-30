@@ -21,6 +21,7 @@ const routes = [
   {
     path: "/products/:id",
     element: <ProductDetail />,
+    errorElement: <ErrorPage />,
   },
 ];
 
