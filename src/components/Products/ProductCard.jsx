@@ -1,7 +1,7 @@
 import styles from "./ProductCard.module.css";
 import { CartContext } from "../CartContext";
 import { useContext, useState } from "react";
-import { useNavigate } from "react-router";
+import { Link, useNavigate } from "react-router";
 
 export default function ProductCard({ product }) {
   const navigate = useNavigate();
@@ -52,7 +52,7 @@ export default function ProductCard({ product }) {
     <div className={styles.productCard}>
       <img src={img} alt="" className={styles.productImg} onClick={() => route(product.id)}/>
       <div className={styles.infoWrapper}>
-        <p className={styles.productTitle} onClick={() => route(product.id)}>{title}</p>
+        <Link className={styles.productTitle} to={`/products/${product.id}`}>{title}</Link>
         <p className={styles.productPrice}>${price}</p>
       </div>
 
