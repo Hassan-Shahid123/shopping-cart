@@ -1,16 +1,25 @@
-# React + Vite
+# Shopping Cart — Client
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React 19 SPA (Vite) for the shopping cart app. Features a client-side cart, product catalog, product detail pages, auth flows, wishlist, checkout, orders, and an admin panel.
 
-Currently, two official plugins are available:
+> **Note:** The React Compiler **is** enabled via `@rolldown/plugin-babel` + `reactCompilerPreset()` in `vite.config.js`.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Commands (run from `client/`)
 
-## React Compiler
+```bash
+npm install       # Install dependencies
+npm run dev       # Start the Vite dev server
+npm run build     # Production build
+npm run preview   # Preview the production build
+npm run lint      # ESLint (flat config)
+npx vitest run    # Run tests once (non-watch)
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Details
 
-## Expanding the ESLint configuration
+- Router: **`react-router` v8** — import from `"react-router"` (not `react-router-dom`).
+- Components: one folder per component under `src/components/<Name>/` (`Name.jsx` + `Name.module.css`).
+- Cart state: `CartContext`/`CartProvider` (wraps the app in `main.jsx`).
+- Data: fetched at runtime from the public [dummyjson.com](https://dummyjson.com) API (no local product data; dev/UI needs network). The client does not call the Express backend yet.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+For full project setup and GitHub instructions, see the [root README](../README.md).
