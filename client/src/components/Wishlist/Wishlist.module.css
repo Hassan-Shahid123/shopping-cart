@@ -1,0 +1,50 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 3rem 1rem;
+}
+
+.title {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 1200px;
+    justify-items: center;
+}
+
+.emptyCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 3rem;
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    border-radius: 1rem;
+}
+
+.emptyText {
+    margin: 0;
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.shopBtn {
+    background-color: black;
+    color: white;
+    font-weight: 700;
+    padding: 0.6rem 1.4rem;
+    border-radius: 1.5rem;
+    text-decoration: none;
+}
+
+.message {
+    color: rgba(0, 0, 0, 0.6);
+}

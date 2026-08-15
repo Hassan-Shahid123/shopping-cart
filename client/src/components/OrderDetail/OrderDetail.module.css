@@ -1,0 +1,115 @@
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 10vh;
+}
+
+.card {
+    width: 360px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem;
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+    margin: 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-align: center;
+}
+
+.info {
+    margin: 0;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+.status {
+    text-transform: capitalize;
+    font-weight: 700;
+    color: black;
+}
+
+.shippingBlock {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    padding: 0.8rem 0;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.subtitle {
+    margin: 0 0 0.2rem 0;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.payBtn {
+    padding: 0.7rem;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 0.8rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.payBtn:hover {
+    background-color: rgba(0, 0, 0, 0.85);
+}
+
+.payBtn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.items {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.itemRow {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+    font-size: 0.95rem;
+}
+
+.totalRow {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+    padding-top: 0.8rem;
+}
+
+.continueBtn {
+    text-align: center;
+    background-color: black;
+    color: white;
+    padding: 0.7rem;
+    border-radius: 0.8rem;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.error {
+    margin: 0;
+    color: red;
+    font-size: 0.9rem;
+}
+
+.message {
+    color: rgba(0, 0, 0, 0.6);
+    font-size: 1.2rem;
+}

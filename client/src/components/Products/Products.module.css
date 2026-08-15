@@ -1,0 +1,89 @@
+.productSection {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1rem 3rem;
+}
+.productList {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  row-gap: 2rem;
+  column-gap: 2rem;
+  justify-items: center;
+}
+
+.filterBar {
+  display: flex;
+  justify-content: center;
+  padding: 0.5rem 1rem 0 1rem;
+}
+
+.clearBtn {
+  background-color: rgba(0, 0, 0, 0.05);
+  border: 1.5px solid rgba(0, 0, 0, 0.2);
+  border-radius: 1rem;
+  padding: 0.4rem 1rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.clearBtn:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.loadingSpinner {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  
+  border: 5px solid rgba(0, 0, 0, 0.1);
+  border-top-color: #3b82f6; 
+  
+  animation: spin 1s ease-in-out infinite;
+}
+
+.spacedText {
+  margin: 1rem 0;
+  color: rgba(0, 0, 0, 0.7);
+}
+
+.loadMoreBtn {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.6rem;
+  border-radius: 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+
+.loadMoreBtn:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.loadMoreBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+@media (max-width: 500px) {
+  .productList {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    align-items: center;
+  }
+}
